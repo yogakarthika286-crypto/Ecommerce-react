@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 65000,
+    "image": "/images/Laptop01.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Smart Phone",
+    "price": 25000,
+    "image": "/images/oppo1.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Headphones",
+    "price": 2500,
+    "image": "/images/Headphones.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 4500,
+    "image": "/images/Watch.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Keyboard",
+    "price": 1800,
+    "image": "/images/keyboard.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Gaming Mouse",
+    "price": 1500,
+    "image": "/images/Mouse.jpg"
+  }
+]
